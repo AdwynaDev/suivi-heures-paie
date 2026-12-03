@@ -528,23 +528,58 @@ de conformité réglementaire ou salariale.
 
 ## ◈ Technical documentation / Documentation technique
 
-The following documentation structure is planned
-for this repository.
 
-| Document | Content |
-| :--- | :--- |
-| README.md | Project overview |
-| CHANGELOG.md | Version history |
-| TESTING.md | Functional validation |
-| docs/architecture.md | Application architecture |
-| docs/data-model.md | Data model |
-| docs/business-rules.md | Business rules |
-| docs/expressions.md | Representative AppSheet expressions |
-| docs/privacy.md | Privacy and anonymization |
-| demo-data/ | Fictional demonstration datasets |
-| screenshots/ | Application screenshots |
+The complete project documentation is available below.
 
-Documentation files will be added progressively.
+La documentation complète du projet est accessible ci-dessous.
+
+### Technical documentation / Documentation technique
+
+| Document | English | Français |
+| :--- | :--- | :--- |
+| [README.md](./README.md) | Project overview | Présentation du projet |
+| [CHANGELOG.md](./CHANGELOG.md) | Version history | Historique des versions |
+| [TESTING.md](./TESTING.md) | Functional validation | Cahier de recette |
+| [Architecture](./docs/architecture.md) | Technical architecture | Architecture technique |
+| [Data Model](./docs/data-model.md) | Data structure and relationships | Modèle de données |
+| [Business Rules](./docs/business-rules.md) | Business logic and algorithms | Règles métier |
+| [Expressions](./docs/expressions.md) | AppSheet expressions | Expressions AppSheet |
+| [Privacy](./docs/privacy.md) | Privacy and data protection | Confidentialité et protection des données |
+
+### Demonstration datasets / Données de démonstration
+
+| Dataset | Records | Description |
+| :--- | ---: | :--- |
+| [contracts.csv](./demo-data/contracts.csv) | 3 | Fictional contracts / Contrats fictifs |
+| [timesheets.csv](./demo-data/timesheets.csv) | 39 | Fictional work records / Postes fictifs |
+| [monthly-summary.csv](./demo-data/monthly-summary.csv) | 3 | Monthly summaries / Synthèses mensuelles |
+| **Total** | **45** | **Fictional records / Données fictives** |
+
+All demonstration datasets contain fictional records.
+
+Toutes les données de démonstration sont fictives.
+
+### Visual resources / Ressources visuelles
+
+[Application screenshots / Captures de l'application](./screenshots/)
+
+---
+
+<div align="center">
+
+[Architecture](./docs/architecture.md) ·
+[Data Model](./docs/data-model.md) ·
+[Business Rules](./docs/business-rules.md) ·
+[Expressions](./docs/expressions.md) ·
+[Privacy](./docs/privacy.md)
+
+[Testing](./TESTING.md) ·
+[Changelog](./CHANGELOG.md) ·
+[Demo Data](./demo-data/) ·
+[Screenshots](./screenshots/)
+
+</div>
+
 
 <p align="right"><a href="#top">↑ Back to top / Retour en haut</a></p>
 
